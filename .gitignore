@@ -233,3 +233,9 @@ pip-log.txt
 /bluenrg1_v2/History/*.Zip
 /bluenrg1_v2/History/C0BB4EA0/*.Zip
 /bluenrg1_v2/Project Outputs for bluenrg/*.zip
+
+# Altium local history, previews and logs: never in git
+History/
+__Previews/
+_Preview/
+Project Logs for */
